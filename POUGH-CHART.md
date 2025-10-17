@@ -21,3 +21,9 @@
 
 ![alt](url)
 <img width="553" height="413" alt="Screenshot 2025-10-17 110457" src="https://github.com/user-attachments/assets/e941add8-69e2-4cbd-bf13-f3d3bae8d215" />
+
+5.5 : INTERACTION BETWEEN SUB SYSTEMS
+
+![alt](url)
+<img width="784" height="393" alt="Screenshot 2025-10-17 110949" src="https://github.com/user-attachments/assets/8dfc5251-4a72-45ad-880e-818796dc5a5a" />
+
