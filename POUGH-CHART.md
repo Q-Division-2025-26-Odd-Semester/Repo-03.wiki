@@ -1,0 +1,8 @@
+5
+![alt](url)
+<img width="1221" height="511" alt="Screenshot 2025-10-17 105513" src="https://github.com/user-attachments/assets/08e56efa-e700-475a-aa93-5982c1800f35" />
+
+5.1 JUSTIFICATION FOR POUGH CHART
+
+![alt](url)
+<img width="1273" height="858" alt="Screenshot 2025-10-17 105848" src="https://github.com/user-attachments/assets/6642e4bf-2028-4ae1-9d51-7bdf540524f9" />
