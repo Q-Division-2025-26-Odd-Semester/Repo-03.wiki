@@ -12,6 +12,11 @@
 ![alt](url)
 <img width="443" height="319" alt="Screenshot 2025-10-17 110259" src="https://github.com/user-attachments/assets/4570b71e-90bb-491c-94e2-5f5fec9c5905" />
 
+5.3 : PRODUCT ARCHITECTURE
+
+![alt](url)
+<img width="1145" height="419" alt="Screenshot 2025-10-17 110811" src="https://github.com/user-attachments/assets/cb12bd5d-bfc3-4392-b4ca-4d9d556eb690" />
+
 5.4 : FUNCTION CLUSTERING 
 
 ![alt](url)
