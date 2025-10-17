@@ -11,3 +11,8 @@
 
 ![alt](url)
 <img width="443" height="319" alt="Screenshot 2025-10-17 110259" src="https://github.com/user-attachments/assets/4570b71e-90bb-491c-94e2-5f5fec9c5905" />
+
+5.4 : FUNCTION CLUSTERING 
+
+![alt](url)
+<img width="553" height="413" alt="Screenshot 2025-10-17 110457" src="https://github.com/user-attachments/assets/e941add8-69e2-4cbd-bf13-f3d3bae8d215" />
