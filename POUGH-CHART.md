@@ -6,3 +6,8 @@
 
 ![alt](url)
 <img width="1273" height="858" alt="Screenshot 2025-10-17 105848" src="https://github.com/user-attachments/assets/6642e4bf-2028-4ae1-9d51-7bdf540524f9" />
+
+5.2 : SELECTED DESIGN 
+
+![alt](url)
+<img width="443" height="319" alt="Screenshot 2025-10-17 110259" src="https://github.com/user-attachments/assets/4570b71e-90bb-491c-94e2-5f5fec9c5905" />
