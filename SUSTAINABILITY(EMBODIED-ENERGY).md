@@ -1,27 +1,43 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Embodied Energy Calculation</title>
+    <meta charset="UTF-8">
+    <title>Embodied Energy Calculation – BOM Table</title>
+
     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
         table {
             width: 100%;
             border-collapse: collapse;
-            font-family: Arial, sans-serif;
         }
+
         th, td {
-            border: 1px solid #000;
+            border: 1.5px solid #000;
             padding: 8px;
             text-align: center;
+            font-size: 14px;
         }
-        th {
-            background-color: #f2f2f2;
+
+        thead th {
+            background-color: #f0f0f0;
+            font-weight: bold;
         }
+
         tfoot td {
             font-weight: bold;
             background-color: #e6e6e6;
         }
     </style>
 </head>
+
 <body>
 
 <h2>Embodied Energy Calculation Table</h2>
