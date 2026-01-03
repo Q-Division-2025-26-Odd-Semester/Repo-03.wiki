@@ -1,13 +1,44 @@
-<!DOCTYPE html>
 <html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Consumerables | Specification as per BOM |   |   |   |   | Quantity | Total Weight (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  | Length (m) | Width (m) | Thickness (m) | Volume (m³) | Weight (kg) |   |   |   |  
+Acrylic Sheet | 0.10 | 0.01 | 0.002 | 0.000002 | 0.0024 | 14 | 2.16 | 117 | 3.9312
+Acrylic Sheet | 0.07 | 0.055 | 0.003 | 0.00001155 | 0.01386 | 3 | 0.04158 | 117 | 4.86486
+Acrylic Sheet | 0.08 | 0.07 | 0.003 | 0.0000168 | 0.02016 | 2 | 0.04032 | 117 | 5.0544
+Acrylic Sheet | 0.08 | 0.04 | 0.004 | 0.0000128 | 0.01536 | 1 | 0.01536 | 117 | 1.79712
+Acrylic Sheet | 0.21 | 0.20 | 0.004 | 0.000168 | 0.2016 | 5 | 1.2096 | 117 | 141.5232
+Total |   |   |   |   |   |   |   |   | 157.17078
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Embodied Energy BOM Table</title>
+    <meta charset="UTF-8">
+    <title>Embodied Energy Table</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 6px;
+            text-align: center;
+        }
+        th {
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
 
-<h2 align="center">Embodied Energy Calculation</h2>
-
-<table border="1" cellpadding="8" cellspacing="0" align="center">
+<table>
     <tr>
         <th rowspan="2">Consumerables</th>
         <th colspan="5">Specification as per BOM</th>
@@ -16,7 +47,6 @@
         <th rowspan="2">Unit Embodied Energy (MJ/kg)</th>
         <th rowspan="2">Total Embodied Energy (MJ)</th>
     </tr>
-
     <tr>
         <th>Length (m)</th>
         <th>Width (m)</th>
@@ -91,11 +121,11 @@
     </tr>
 
     <tr>
-        <th colspan="9">Total Embodied Energy</th>
-        <th>157.17078 MJ</th>
+        <th>Total</th>
+        <th colspan="8"></th>
+        <th>157.17078</th>
     </tr>
 </table>
 
 </body>
 </html>
-
