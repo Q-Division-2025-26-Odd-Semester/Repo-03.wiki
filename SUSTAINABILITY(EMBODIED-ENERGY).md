@@ -29,18 +29,22 @@
 <table>
     <thead>
         <tr>
-            <th>Consumerables</th>
+            <th rowspan="2">Consumerables</th>
+            <th colspan="5">Specification as per BOM</th>
+            <th rowspan="2">Quantity</th>
+            <th rowspan="2">Total Weight (kg)</th>
+            <th rowspan="2">Unit Embodied Energy (MJ/kg)</th>
+            <th rowspan="2">Total Embodied Energy (MJ)</th>
+        </tr>
+        <tr>
             <th>Length (m)</th>
             <th>Width (m)</th>
             <th>Thickness (m)</th>
             <th>Volume (m³)</th>
             <th>Weight (kg)</th>
-            <th>Quantity</th>
-            <th>Total Weight (kg)</th>
-            <th>Unit Embodied Energy (MJ/kg)</th>
-            <th>Total Embodied Energy (MJ)</th>
         </tr>
     </thead>
+
     <tbody>
         <tr>
             <td>Acrylic Sheet</td>
@@ -54,6 +58,7 @@
             <td>117</td>
             <td>3.9312</td>
         </tr>
+
         <tr>
             <td>Acrylic Sheet</td>
             <td>0.07</td>
@@ -66,6 +71,7 @@
             <td>117</td>
             <td>4.86486</td>
         </tr>
+
         <tr>
             <td>Acrylic Sheet</td>
             <td>0.08</td>
@@ -78,6 +84,7 @@
             <td>117</td>
             <td>5.0544</td>
         </tr>
+
         <tr>
             <td>Acrylic Sheet</td>
             <td>0.08</td>
@@ -90,6 +97,7 @@
             <td>117</td>
             <td>1.79712</td>
         </tr>
+
         <tr>
             <td>Acrylic Sheet</td>
             <td>0.21</td>
@@ -103,6 +111,7 @@
             <td>141.5232</td>
         </tr>
     </tbody>
+
     <tfoot>
         <tr>
             <td colspan="9">Total Embodied Energy</td>
