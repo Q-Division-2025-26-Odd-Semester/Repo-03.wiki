@@ -2,25 +2,6 @@
 <html>
 <head>
     <title>Embodied Energy Calculation</title>
-    <style>
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-family: Arial, sans-serif;
-        }
-        th, td {
-            border: 1px solid #000;
-            padding: 8px;
-            text-align: center;
-        }
-        th {
-            background-color: #f2f2f2;
-        }
-        tfoot td {
-            font-weight: bold;
-            background-color: #e6e6e6;
-        }
-    </style>
 </head>
 <body>
 
