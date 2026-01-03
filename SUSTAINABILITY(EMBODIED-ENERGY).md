@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Embodied Energy Calculation</title>
 </head>
 <body>
 
